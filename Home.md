@@ -6,7 +6,7 @@ Welcome to the IntrAnat wiki!
 
 * Semi-automatic estimation of the volume of resection
 
-* Importation of SEEG files (for now only .TRC, Micromed©)
+* Importation of SEEG files (for now only .TRC, [Micromed](http://www.micromed.eu/en-us/)©)
 
 * Display of cortico-cortical evoked potential mapping
 
