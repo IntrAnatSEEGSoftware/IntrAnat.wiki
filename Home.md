@@ -19,6 +19,6 @@ Welcome to the IntrAnat wiki!
 * groupDisplay can be used to visualize electrode contacts from many patients over images in the MNI referential and to research patients according to different keywords.
 
 
-IntranatElectrodes software is based on BrainVISA, Morphologist and Cortical Surface. It uses ANTs and spm12 for multimodality coregistration and spm12 for estimation of the deformation field to convert into MNI Space. It needs a Matlab license to run the normalisation and groupDisplay interface. 
+IntranatElectrodes software is based on [Brainvisa](http://brainvisa.fr/web/index.html), [Morphologist](http://brainvisa.fr/web/morphologist.html) and [Cortical Surface](http://meca-brain.org/software/marsatlas/). It uses [ANTs](http://stnava.github.io/ANTs/) and [spm12](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/) for multimodality coregistration and [spm12](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/) for estimation of the deformation field to convert into MNI Space. It needs for now a Matlab license to run the normalisation and groupDisplay interface. 
 
 ## How to install:
