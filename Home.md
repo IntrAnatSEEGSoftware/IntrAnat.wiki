@@ -21,4 +21,21 @@ Welcome to the IntrAnat wiki!
 
 IntranatElectrodes software is based on [Brainvisa](http://brainvisa.fr/web/index.html), [Morphologist](http://brainvisa.fr/web/morphologist.html) and [Cortical Surface](http://meca-brain.org/software/marsatlas/). It uses [ANTs](http://stnava.github.io/ANTs/) and [spm12](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/) for multimodality coregistration and [spm12](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/) for estimation of the deformation field to convert into MNI Space. It needs for now a Matlab license to run the normalisation and groupDisplay interface. 
 
-## How to install:
+## How to install
+There are two main options at the moment
+* Use Docker. We created a (very large) docker image that contains all necessary dependencies. On a linux distribution such as Ubuntu 16.04, install docker with `sudo apt-get install docker.io`. Then run `docker pull demanp/intranat:release`.
+Create a directory to store Brainvisa and Intranat database on your computer. If your user is called USER, create /home/USER/BvDatabase
+Then you need to run the docker image with a number of options that allow OpenGL to work with docker : 
+> docker run -u USER -it -v /home/USER/BvDatabase:/casa/BvDatabase -v /home/manik/.ssh/id_rsa:/home/user/.ssh/id_rsa             -v /home/manik/.ssh/id_rsa.pub:/home/user/.ssh/id_rsa.pub --net=host -v /tmp/.X11-unix:/tmp/.X11-unix -e QT_X11_NO_MITSHM=1 --privileged -e DISPLAY=$DISPLAY -v /usr/share/X11/locale:/usr/share/X11/locale:ro  demanp/intranat:release /bin/bash
+In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
+
+* Install manually.
+  * Clone this repository. 
+  * Checkout brainvisa_4.6 branch
+  * [Download](http://brainvisa.info) and install Brainvisa 4.6
+  * Inside the brainvisa installation, in the brainvisa/toolboxes directory, create a symbolic link to IntrAnat/epilepsy-toolbox called epilepsy.
+  * Install Freesurfer, ANTs, Matlab and SPM12
+  * In a terminal, run `source BRAINVISA_INSTALL/bin/bv_env.sh; cd INTRANAT_INSTALL; python ImageImport.py`
+
+## How to use it
+Please read the [user documentation](https://github.com/IntrAnatSEEGSoftware/IntrAnat/blob/brainvisa_4.6/doc/user_documentation.pdf).
