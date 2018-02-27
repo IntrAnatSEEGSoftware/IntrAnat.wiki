@@ -31,6 +31,7 @@ In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or
 
 * Install manually.
   * Clone this repository. 
+  * Uncompress [this file](https://f-tract.eu/wp-content/uploads/2018/02/MNI_Parcels.tar.gz) in the git folder 
   * Checkout brainvisa_4.6 branch
   * [Download](http://brainvisa.info) and install Brainvisa 4.6
   * Inside the brainvisa installation, in the brainvisa/toolboxes directory, create a symbolic link to IntrAnat/epilepsy-toolbox called epilepsy.
