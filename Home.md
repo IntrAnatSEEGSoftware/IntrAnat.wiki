@@ -31,12 +31,15 @@ In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or
 
 * Install manually.
   * Clone this repository. 
-  * Uncompress [this file](https://f-tract.eu/wp-content/uploads/2018/02/MNI_Parcels.tar.gz) in the git folder 
+  * Uncompress [this file](https://f-tract.eu/wp-content/uploads/2018/02/MNI_Parcels.tar.gz) in the git folder (if the link doesn't work please look at [this page](https://f-tract.eu/software/intranat))
   * Checkout brainvisa_4.6 branch
   * [Download](http://brainvisa.info) and install Brainvisa 4.6
   * Inside the brainvisa installation, in the brainvisa/toolboxes directory, create a symbolic link to IntrAnat/epilepsy-toolbox called epilepsy.
   * Install Freesurfer, ANTs, Matlab and SPM12
   * In a terminal, run `source BRAINVISA_INSTALL/bin/bv_env.sh; cd INTRANAT_INSTALL; python ImageImport.py`
+
+* Defaced Database
+A defaced Database can be found here. (if the link doesn't work please look at [this page](https://f-tract.eu/software/intranat).)
 
 ## How to use it
 Please read the [user documentation](https://github.com/IntrAnatSEEGSoftware/IntrAnat/blob/brainvisa_4.6/doc/user_documentation.pdf).
