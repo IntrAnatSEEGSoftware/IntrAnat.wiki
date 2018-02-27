@@ -1,7 +1,7 @@
 Welcome to the IntrAnat wiki!
 
 ## A software to visualize electrodes implantation on image data and prepare database for group studies.
-
+![](https://f-tract.eu/wp-content/uploads/2016/06/imageftractwebsite.png)
 * Multimodality and electrode implantation with 3D display and easy co-registration between modalities. (MRI : T1, T2, FLAIR, fMRI, DTI; CT ; PET)
 
 * Semi-automatic estimation of the volume of resection
@@ -37,11 +37,14 @@ If you want to use a sample dataset, download the "defaced database" at the end 
   * Checkout brainvisa_4.6 branch
   * [Download](http://brainvisa.info) and install Brainvisa 4.6
   * Inside the brainvisa installation, in the brainvisa/toolboxes directory, create a symbolic link to IntrAnat/epilepsy-toolbox called epilepsy.
-  * Install Freesurfer, ANTs, Matlab and SPM12
+  * Inside the brainvisa installation, in the shared/brainvisa-shared directory, create a symbolic link to IntrAnat/electrode_models.
+  * Run Brainvisa and update the databases (in data management toolbox / update databases, but it should open automatically the first time you run brainvisa)
+  * In Brainvisa preferences, in the database section, add a directory on your computer to use as the main database for your data
+  * Install Freesurfer, ANTs, Matlab (they must be in the PATH) and SPM12 (must be available in matlab standard path)
   * In a terminal, run `source BRAINVISA_INSTALL/bin/bv_env.sh; cd INTRANAT_INSTALL; python ImageImport.py`
 
 * Defaced Database
-A defaced Database can be found here. (if the link doesn't work please look at [this page](https://f-tract.eu/software/intranat).)
+A defaced Database can be found [here](http://f-tract.eu/wp-content/uploads/2018/02/BrainvisaDB_Defaced.tar.gz). (if the link doesn't work please look at [this page](https://f-tract.eu/software/intranat).)
 
 ## How to use it
 Please read the [user documentation](https://github.com/IntrAnatSEEGSoftware/IntrAnat/blob/brainvisa_4.6/doc/user_documentation.pdf).
