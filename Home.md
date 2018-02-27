@@ -26,8 +26,10 @@ There are two main options at the moment
 * Use Docker. We created a (very large) docker image that contains all necessary dependencies. On a linux distribution such as Ubuntu 16.04, install docker with `sudo apt-get install docker.io`. Then run `docker pull demanp/intranat:release`.
 Create a directory to store Brainvisa and Intranat database on your computer. If your user is called USER, create /home/USER/BvDatabase
 Then you need to run the docker image with a number of options that allow OpenGL to work with docker : 
-> docker run -u USER -it -v /home/USER/BvDatabase:/casa/BvDatabase -v /home/manik/.ssh/id_rsa:/home/user/.ssh/id_rsa             -v /home/manik/.ssh/id_rsa.pub:/home/user/.ssh/id_rsa.pub --net=host -v /tmp/.X11-unix:/tmp/.X11-unix -e QT_X11_NO_MITSHM=1 --privileged -e DISPLAY=$DISPLAY -v /usr/share/X11/locale:/usr/share/X11/locale:ro  demanp/intranat:release /bin/bash
+> docker run -u USER -it -v /home/USER/BvDatabase:/casa/BvDatabase -v /home/USER/.ssh/id_rsa:/home/user/.ssh/id_rsa             -v /home/USER/.ssh/id_rsa.pub:/home/user/.ssh/id_rsa.pub --net=host -v /tmp/.X11-unix:/tmp/.X11-unix -e QT_X11_NO_MITSHM=1 --privileged -e DISPLAY=$DISPLAY -v /usr/share/X11/locale:/usr/share/X11/locale:ro  demanp/intranat:release /bin/bash
 In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
+
+If you want to use a sample dataset, download the "defaced database" at the end of this page, uncompress it into your local database /home/USER/BvDatabase, then run the docker container, start "brainvisa" command, choose the "Data Management" toolbox, double*click on the "Update Databases", the /casa/BvDatabase should be selected, then click on the "update" button. This allows brainvisa to index the data you added into its database directory. You can now close brainvisa. You can then run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
 
 * Install manually.
   * Clone this repository. 
