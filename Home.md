@@ -28,7 +28,7 @@ Create a directory to store Brainvisa and Intranat database on your computer. If
 Then you need to run the docker image with a number of options that allow OpenGL to work with docker : 
 > docker run -u USER -it -v /home/USER/BvDatabase:/casa/BvDatabase -v /home/USER/.ssh/id_rsa:/home/user/.ssh/id_rsa             -v /home/USER/.ssh/id_rsa.pub:/home/user/.ssh/id_rsa.pub --net=host -v /tmp/.X11-unix:/tmp/.X11-unix -e QT_X11_NO_MITSHM=1 --privileged -e DISPLAY=$DISPLAY -v /usr/share/X11/locale:/usr/share/X11/locale:ro  demanp/intranat:release /bin/bash
 
-If > -u USER doesn't work, try replacing by >- u `id -u`:`id -g`
+If > -u USER doesn't work, try replacing by > -u `id -u`:`id -g`
 
 In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
 
