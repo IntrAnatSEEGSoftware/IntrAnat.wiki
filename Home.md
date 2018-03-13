@@ -32,6 +32,10 @@ If > -u USER doesn't work, try replacing by > -u `id -u`:`id -g`
 
 In the container, run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
 
+For now IntrAnat as a matlab dependencies, so you have to mount matlab from your host machine into the docker image:
+https://hub.docker.com/r/ninjaben/matlab-support/
+we are working to remove this dependicy but it's not ready yet
+
 If you want to use a sample dataset, download the "defaced database" at the end of this page, uncompress it into your local database /home/USER/BvDatabase, then run the docker container, start "brainvisa" command, choose the "Data Management" toolbox, double*click on the "Update Databases", the /casa/BvDatabase should be selected, then click on the "update" button. This allows brainvisa to index the data you added into its database directory. You can now close brainvisa. You can then run `cd /usr/local/IntrAnat`, then `python ImageImport.py`, or `python locateElectrodes.py` according to the software you want to run.
 
 * Install manually.
