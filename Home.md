@@ -2,6 +2,8 @@ Welcome to the IntrAnat wiki!
 
 ## A software to visualize electrodes implantation on image data and prepare database for group studies.
 ![](https://f-tract.eu/wp-content/uploads/2016/06/imageftractwebsite.png)
+[https://f-tract.eu/software/intranat](https://f-tract.eu/software/intranat)
+
 * Multimodality and electrode implantation with 3D display and easy co-registration between modalities. (MRI : T1, T2, FLAIR, fMRI, DTI; CT ; PET)
 
 * Semi-automatic estimation of the volume of resection
