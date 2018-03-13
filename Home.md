@@ -1,7 +1,6 @@
 Welcome to the IntrAnat wiki!
 
-## A software to visualize electrodes implantation on image data and prepare database for group studies.
-!
+## A software to visualize electrodes implantation on image data and prepare database for group studies.!
 [https://f-tract.eu/software/intranat](https://f-tract.eu/software/intranat)
 [](https://f-tract.eu/wp-content/uploads/2016/06/imageftractwebsite.png)
 
